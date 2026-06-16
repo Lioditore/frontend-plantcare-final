@@ -152,7 +152,7 @@ header h1{
    TOMBOL DETECTION
 ========================= */
 
-button{
+.detection-btn{
     position:absolute;
 
     left:50%;
@@ -177,6 +177,6 @@ button{
     z-index:100;
 }
 
-button:hover{
+.detection-btn:hover{
     background:#365840;
 }
