@@ -1,0 +1,326 @@
+.about {
+  background-color: #e2f5ca;
+  width: 100%;
+  min-width: 1440px;
+  min-height: 1024px;
+  position: relative;
+}
+
+.about .rectangle {
+  position: absolute;
+  top: 57px;
+  left: 48px;
+  width: 1343px;
+  height: 90px;
+  background-color: #ffffff;
+  border-radius: 25px;
+  box-shadow: 0px 4px 4px #00000040;
+}
+
+.about .text-wrapper {
+  position: absolute;
+  top: 75px;
+  left: 1219px;
+  font-family: "Poppins-Bold", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 36px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.about .div {
+  position: absolute;
+  top: 75px;
+  left: 977px;
+  font-family: "Poppins-Bold", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 36px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.about .text-wrapper-2 {
+  position: absolute;
+  top: 75px;
+  left: 829px;
+  font-family: "Poppins-Bold", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 36px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.about .rectangle-2 {
+  position: absolute;
+  top: 78px;
+  left: 1210px;
+  width: 144px;
+  height: 48px;
+  background-color: #58844380;
+  border-radius: 40px;
+}
+
+.about .rectangle-3 {
+  position: absolute;
+  top: 201px;
+  left: 48px;
+  width: 396px;
+  height: 391px;
+  background-color: #badfaf;
+  border-radius: 30px;
+}
+
+.about .rectangle-4 {
+  position: absolute;
+  top: 611px;
+  left: 797px;
+  width: 396px;
+  height: 391px;
+  background-color: #badfaf;
+  border-radius: 30px;
+}
+
+.about .rectangle-5 {
+  position: absolute;
+  top: 611px;
+  left: 246px;
+  width: 396px;
+  height: 391px;
+  background-color: #badfaf;
+  border-radius: 30px;
+}
+
+.about .rectangle-6 {
+  position: absolute;
+  top: 201px;
+  left: 995px;
+  width: 396px;
+  height: 391px;
+  background-color: #badfaf;
+  border-radius: 30px;
+}
+
+.about .rectangle-7 {
+  position: absolute;
+  top: 201px;
+  left: 522px;
+  width: 396px;
+  height: 391px;
+  background-color: #badfaf;
+  border-radius: 30px;
+}
+
+.about .p {
+  position: absolute;
+  top: 286px;
+  left: 69px;
+  width: 353px;
+  font-family: "Poppins-Light", Helvetica;
+  font-weight: 300;
+  color: #000000;
+  font-size: 20px;
+  letter-spacing: 4px;
+  line-height: 23px;
+}
+
+.about .membantu-mendeteksi{
+  position: absolute;
+  top: 256px;
+  left: 535px;
+  width: 353px;
+  font-family: "Poppins-Light", Helvetica;
+  font-weight: 300;
+  color: #000000;
+  font-size: 20px;
+  letter-spacing: 4px;
+  line-height: 23px;
+}
+
+.about .plant-disease{
+  position: absolute;
+  top: 698px;
+  left: 267px;
+  width: 353px;
+  font-family: "Poppins-Light", Helvetica;
+  font-weight: 300;
+  color: #000000;
+  font-size: 20px;
+  letter-spacing: 4px;
+  line-height: 23px;
+}
+
+.about .nailah-dhiya-hanifah{
+  position: absolute;
+  top: 688px;
+  left: 818px;
+  width: 353px;
+  font-family: "Poppins-Light", Helvetica;
+  font-weight: 300;
+  color: #000000;
+  font-size: 20px;
+  letter-spacing: 4px;
+  line-height: 23px;
+}
+
+.about .frontend-HTML-CSS{
+  position: absolute;
+  top: 279px;
+  left: 1016px;
+  width: 353px;
+  font-family: "Poppins-Light", Helvetica;
+  font-weight: 300;
+  color: #000000;
+  font-size: 20px;
+  letter-spacing: 4px;
+  line-height: 23px;
+}
+
+.about .rectangle-8 {
+  position: absolute;
+  top: 219px;
+  left: 139px;
+  width: 213px;
+  height: 47px;
+  background-color: #4a854c;
+  border-radius: 20px;
+  box-shadow: 0px 4px 4px #00000040;
+}
+
+.about .rectangle-9 {
+  position: absolute;
+  top: 219px;
+  left: 613px;
+  width: 213px;
+  height: 47px;
+  background-color: #4a854c;
+  border-radius: 20px;
+  box-shadow: 0px 4px 4px #00000040;
+}
+
+.about .rectangle-10 {
+  position: absolute;
+  top: 219px;
+  left: 1086px;
+  width: 213px;
+  height: 47px;
+  background-color: #4a854c;
+  border-radius: 20px;
+  box-shadow: 0px 4px 4px #00000040;
+}
+
+.about .rectangle-11 {
+  position: absolute;
+  top: 631px;
+  left: 888px;
+  width: 213px;
+  height: 47px;
+  background-color: #4a854c;
+  border-radius: 20px;
+  box-shadow: 0px 4px 4px #00000040;
+}
+
+.about .rectangle-12 {
+  position: absolute;
+  top: 631px;
+  left: 337px;
+  width: 213px;
+  height: 47px;
+  background-color: #4a854c;
+  border-radius: 20px;
+  box-shadow: 0px 4px 4px #00000040;
+}
+
+.about .text-wrapper-3 {
+  position: absolute;
+  top: 231px;
+  left: 149px;
+  text-shadow: 0px 4px 4px #00000040;
+  font-family: "Poppins-Regular", Helvetica;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 20px;
+  letter-spacing: 2px;
+  line-height: 23px;
+  white-space: nowrap;
+}
+
+.about .text-wrapper-4 {
+  position: absolute;
+  top: 643px;
+  left: 398px;
+  text-shadow: 0px 4px 4px #00000040;
+  font-family: "Poppins-Regular", Helvetica;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 20px;
+  letter-spacing: 2px;
+  line-height: 23px;
+  white-space: nowrap;
+}
+
+.about .text-wrapper-5 {
+  position: absolute;
+  top: 643px;
+  left: 974px;
+  text-shadow: 0px 4px 4px #00000080;
+  font-family: "Poppins-Regular", Helvetica;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 20px;
+  letter-spacing: 2px;
+  line-height: 23px;
+  white-space: nowrap;
+}
+
+.about .text-wrapper-6 {
+  position: absolute;
+  top: 231px;
+  left: 681px;
+  text-shadow: 0px 4px 4px #00000080;
+  font-family: "Poppins-Regular", Helvetica;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 20px;
+  letter-spacing: 2px;
+  line-height: 23px;
+  white-space: nowrap;
+}
+
+.about .text-wrapper-7 {
+  position: absolute;
+  top: 231px;
+  left: 1137px;
+  text-shadow: 0px 4px 4px #00000080;
+  font-family: "Poppins-Regular", Helvetica;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 20px;
+  letter-spacing: 2px;
+  line-height: 23px;
+  white-space: nowrap;
+}
+
+.about .plant-care {
+  position: absolute;
+  top: 82px;
+  left: 74px;
+  font-family: "Molle-Regular", Helvetica;
+  font-weight: 400;
+  color: transparent;
+  font-size: 32px;
+  letter-spacing: 6.4px;
+  line-height: normal;
+}
+
+.about .span {
+  color: #1c5925;
+  letter-spacing: 2.05px;
+}
+
+.about .text-wrapper-8 {
+  color: #00bc1d;
+  letter-spacing: 2.05px;
+}
